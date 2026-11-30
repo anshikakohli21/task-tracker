@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@layer components{
+    .filterBtn{
+        @apply mx-6 bg-[#151751] rounded-[8px] h-9 w-25 text-[#dedede] font-semibold border-1 border-[#1f236f]
+    }
+}
