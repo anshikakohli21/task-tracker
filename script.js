@@ -105,4 +105,10 @@ all.addEventListener('click',() => {
     render(tasks)
 })
 
+input.addEventListener("keydown",() => {
+    if (event.key === "Enter"){
+        addTask()
+    }
+})
+
 loadTasks();
